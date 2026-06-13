@@ -13,12 +13,7 @@ my-website/
 ├── birthday-gift-script.js    # Scripts for gift page
 ├── vercel.json               # Vercel configuration
 ├── .gitignore                # Git ignore rules
-├── images/                   # Image assets folder
-│   ├── photo1.jpeg          # Photo for lock screen
-│   ├── photo2.jpeg          # Cake/birthday photo
-│   ├── flag1.png            # Decoration flags
-│   ├── hat.png              # Party hat
-│   └── gift-pic.png         # Gift image
+├── (images hosted remotely)  # Images are served from external URLs
 └── README.md                # This file
 ```
 
@@ -30,14 +25,8 @@ my-website/
 
 ### Installation & Deployment
 
-1. **Prepare your images:**
-   - Create an `images/` folder in the root directory
-   - Add your images:
-     - `photo1.jpeg` - Portrait for lock screen
-     - `photo2.jpeg` - Birthday cake/main image
-     - `flag1.png` - Decoration flags (350x350px recommended)
-     - `hat.png` - Party hat icon (130x130px recommended)
-     - `gift-pic.png` - Gift picture (280x220px recommended)
+1. **Images are hosted remotely:** This project uses externally hosted image URLs
+   (already embedded in the HTML). You don't need a local `images/` folder.
 
 2. **Deploy to Vercel:**
 
@@ -134,9 +123,9 @@ The website is fully responsive and works on:
 ## 🐛 Troubleshooting
 
 ### Images not showing?
-- Ensure the `images/` folder exists in your root directory
-- Check that image filenames match exactly (case-sensitive)
-- Verify images are in supported formats (JPEG, PNG)
+- This project uses externally hosted image URLs embedded in the HTML.
+- If an image doesn't appear, verify the remote URL is reachable in your browser.
+- If needed, replace the embedded URL in the HTML with a reachable image URL.
 
 ### Links not working after deployment?
 - Make sure all HTML files are at the root level

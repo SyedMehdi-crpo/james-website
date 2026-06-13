@@ -5,7 +5,7 @@
 - [ ] All HTML files at root level (index.html, birthday-surprise.html, birthday-gift.html)
 - [ ] CSS files properly named (birthday-gift-style.css)
 - [ ] JS files in place (birthday-gift-script.js)
-- [ ] Images folder created with required images
+- [ ] Images are reachable at their remote URLs (no local `images/` folder required)
 - [ ] vercel.json configuration file present
 - [ ] .gitignore file in place
 - [ ] All links tested locally
@@ -67,12 +67,7 @@ Your deployed site should have this structure:
 ├── birthday-gift-style.css
 ├── birthday-gift-script.js
 ├── vercel.json
-├── images/
-│   ├── photo1.jpeg
-│   ├── photo2.jpeg
-│   ├── flag1.png
-│   ├── hat.png
-│   └── gift-pic.png
+├── (images hosted remotely; HTML uses external URLs)
 └── README.md
 ```
 
