@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Coiny&family=Titan+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nerko+One&family=Sriracha&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --color-pink: #feecea;
+    --color-white: #fff;
+    --color-black: #333;
+    --color-text-pink: #ff7882;
+    --color-heart: #F61F1F;
+    --color-bg-letter: #fff8e4;
+    --color-border: #DACCBF;
+}
+html{
+    height: 100%;
+}
+body {
+    position: relative;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-image:linear-gradient(var(--color-pink), var(--color-pink));
+}
+#wrapper{
+    position: relative;
+    background-color: transparent;
+    background-image: linear-gradient(0deg, transparent 24%, rgba(255, 255, 255, 1) 25%, rgba(255, 255, 255, 1) 26%, transparent 27%, transparent 74%, rgba(255, 255, 255, 1) 75%, rgba(255, 255, 255, 1) 76%, transparent 77%, transparent), linear-gradient(90deg, transparent 24%, rgba(255, 255, 255, 1) 25%, rgba(255, 255, 255,1) 26%, transparent 27%, transparent 74%, rgba(255, 255, 255, 1) 75%, rgba(255, 255, 255, 1) 76%, transparent 77%, transparent);
+    height:100%;
+    background-size:80px 80px;
+    overflow: hidden;
+    z-index: 1;
+}
+.flag__birthday{
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-200px);
+    animation: translateYFlag 1.5s 2s forwards;
+}
+@keyframes translateYFlag{
+    to{
+        transform: translateY(-10px);
+    }
+}
+.flag__birthday .flag__left{
+    transform: rotate(-10deg) translate(-20px,30px);
+    animation: leftFlagRotate 1s 2.5s forwards;
+}
+@keyframes leftFlagRotate{
+    to{
+        transform: rotate(-5deg) translate(-10px,40px);
+    }
+}
+.flag__birthday .flag__right{
+    transform: rotate(10deg) translate(20px,30px);
+    animation: rightFlagRotate 1s 2.5s forwards;
+}
+@keyframes rightFlagRotate{
+    to{
+        transform: rotate(5deg) translate(10px,40px);
+    }
+}
+.content{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 20px;
+    gap: 40px;
+}
+.content .left{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    z-index: 2;
+    animation: leftSlideIn 0.8s ease-out;
+}
+@keyframes leftSlideIn {
+    from {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.content .right{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: rightSlideIn 0.8s ease-out;
+}
+@keyframes rightSlideIn {
+    from {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.title{
+    position: relative;
+}
+.title h1{
+    font-family: 'Coiny', cursive;
+    font-size: clamp(2rem, 8vw, 5rem);
+    font-weight: bold;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #ff3366, #ff9999);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 3px;
+    margin: 0;
+}
+.title h1 span{
+    display: inline-block;
+    animation: pop 0.5s ease-out;
+    animation-fill-mode: both;
+}
+.title h1.happy span:nth-child(1){animation-delay: 4s;}
+.title h1.happy span:nth-child(2){animation-delay: 4.2s;}
+.title h1.happy span:nth-child(3){animation-delay: 4.4s;}
+.title h1.happy span:nth-child(4){animation-delay: 4.6s;}
+.title h1.happy span:nth-child(5){animation-delay: 4.8s;}
+.title h1.birthday span:nth-child(1){animation-delay: 5s;}
+.title h1.birthday span:nth-child(2){animation-delay: 5.2s;}
+.title h1.birthday span:nth-child(3){animation-delay: 5.4s;}
+.title h1.birthday span:nth-child(4){animation-delay: 5.6s;}
+.title h1.birthday span:nth-child(5){animation-delay: 5.8s;}
+.title h1.birthday span:nth-child(6){animation-delay: 6s;}
+.title h1.birthday span:nth-child(7){animation-delay: 6.2s;}
+.title h1.birthday span:nth-child(8){animation-delay: 6.4s;}
+@keyframes pop {
+    0%{
+        transform: scale(0) translateY(50px) rotateZ(10deg);
+        opacity: 0;
+    }
+    100%{
+        transform: scale(1) translateY(0) rotateZ(0deg);
+        opacity: 1;
+    }
+}
+.hat{
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: hatBounce 0.6s ease 6s infinite;
+}
+@keyframes hatBounce {
+    0%, 100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    50% {
+        transform: translateX(-50%) translateY(-20px);
+    }
+}
+.hat img{
+    width: 100%;
+    display: block;
+}
+.date__of__birth{
+    font-size: 1.2rem;
+    font-family: 'Titan One', cursive;
+    color: var(--color-text-pink);
+}
+.date__of__birth span{
+    display: block;
+    animation: textFadeIn 0.8s ease 3s backwards;
+}
+@keyframes textFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.btn{
+    display: flex;
+    gap: 10px;
+    animation: btnFadeIn 0.8s ease 3.5s backwards;
+}
+@keyframes btnFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.btn button{
+    padding: 12px 24px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #ff6b9d, #ffa751);
+    color: white;
+    font-family: 'Titan One', cursive;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.btn button::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s ease;
+}
+.btn button:hover::before{
+    left: 100%;
+}
+.btn button:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+.btn button:active{
+    transform: translateY(-2px);
+}
+.box__account{
+    position: relative;
+    width: 280px;
+    height: 280px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #fff5f5, #ffe4f0);
+    padding: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    border: 3px solid rgba(255, 107, 157, 0.2);
+    animation: boxBounce 0.6s ease 3s;
+}
+@keyframes boxBounce {
+    0% {
+        transform: scale(0.8) rotateY(20deg);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1) rotateY(0);
+        opacity: 1;
+    }
+}
+.box__account .image{
+    width: 100%;
+    height: 220px;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 10px;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+.box__account .image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.box__account .name{
+    text-align: center;
+    font-family: 'Nerko One', cursive;
+    font-size: 1.5rem;
+    color: var(--color-text-pink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.box__account .name i{
+    font-size: 1.2rem;
+    animation: heartBeat 1s ease-in-out infinite;
+}
+@keyframes heartBeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+@media (max-width: 768px) {
+    .content{
+        flex-direction: column;
+        gap: 20px;
+        padding: 10px;
+    }
+    .content .left{
+        gap: 20px;
+    }
+    .title h1{
+        font-size: clamp(1.5rem, 6vw, 3rem);
+    }
+    .box__account{
+        width: 200px;
+        height: 200px;
+    }
+    .box__account .image{
+        height: 150px;
+    }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "birthday-surprise-website",
+  "version": "1.0.0",
+  "description": "Beautiful interactive birthday surprise website with animations and interactive features",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server",
+    "build": "echo 'No build step needed for static site'"
+  },
+  "keywords": [
+    "birthday",
+    "surprise",
+    "interactive",
+    "animations",
+    "web"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}

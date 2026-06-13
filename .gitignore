@@ -1,0 +1,29 @@
+# Dependencies and build files
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+.env.local
+.env
+
+# Build and dist
+dist/
+build/
+
+# Vercel
+.vercel
+
+# Optional: exclude other folders from version control
+# First/
+# Second/
+# third/
